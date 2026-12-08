@@ -142,5 +142,4 @@ cd frontend && npm ci && npm run typecheck && npm test
   des titres ; ils se personnalisent mieux avec de vraies notes.
 - Les couvertures automatiques exigent un accès Internet côté API.
 - Cette version a été écrite sans pouvoir lancer Docker, le build du frontend ni la suite `pytest` complète : les
-  algorithmes ont été vérifiés en local, le reste doit l'être au premier `docker compose up --build`.#   s y s r e c o m a n d a t i o n - m a i n  
- 
+  algorithmes ont été vérifiés en local, le reste doit l'être au premier `docker compose up --build`.
